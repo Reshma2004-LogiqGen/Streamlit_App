@@ -1,0 +1,6 @@
+streamlit
+openai
+PyPDF2
+python-dotenv
+numpy
+psycopg2-binary
